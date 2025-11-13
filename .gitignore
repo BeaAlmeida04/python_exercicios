@@ -1,0 +1,10 @@
+Library/
+Movies/
+Music/
+Pictures/
+Downloads/
+Documents/
+Google Drive/
+venv/
+*.DS_Store
+
